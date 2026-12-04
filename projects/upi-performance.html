@@ -2,6 +2,23 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UPI Transaction Performance Dashboard | Yadu Sharma</title><meta name="description" content="UPI transaction performance dashboard case study by Yadu Sharma using Microsoft Excel.">
 <style>
 :root{--bg:#080b14;--panel:#111a2a;--ink:#edf2ff;--muted:#a6b1c8;--line:#26334a;--accent:#a78bfa;--cyan:#67e8f9;--max:1050px}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0,#25224d 0,transparent 38%),var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}.wrap{width:min(calc(100% - 36px),var(--max));margin:auto}a{color:var(--cyan);text-decoration:none}.top{padding:22px 0;border-bottom:1px solid #ffffff17}.top a{color:var(--muted);font-size:13px}.hero{padding:72px 0 50px}.eyebrow{font-size:11px;letter-spacing:.18em;color:var(--cyan);text-transform:uppercase;font-weight:700}.hero h1{font-size:clamp(38px,6vw,62px);line-height:1.08;letter-spacing:-.05em;margin:14px 0}.hero p{color:var(--muted);font-size:18px;max-width:760px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tag{border:1px solid #a78bfa44;background:#a78bfa14;color:#d8ceff;border-radius:99px;padding:5px 10px;font-size:12px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 30px}.stat,.panel{background:linear-gradient(145deg,#141d30,#0e1523);border:1px solid var(--line);border-radius:16px;padding:20px}.stat strong{display:block;font-size:25px;letter-spacing:-.03em}.stat span{color:var(--muted);font-size:12px}.section{padding:38px 0;border-top:1px solid #ffffff10}.section h2{font-size:28px;line-height:1.2;margin:0 0 14px}.section p,.section li{color:var(--muted)}.cols{display:grid;grid-template-columns:1fr 1fr;gap:15px}.chartrow{display:grid;grid-template-columns:130px 1fr 90px;gap:10px;align-items:center;margin:12px 0;color:var(--muted);font-size:13px}.track{height:10px;background:#252f44;border-radius:99px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#8b5cf6,#67e8f9);border-radius:99px}.callout{border-left:3px solid var(--accent);background:#a78bfa12;padding:14px 18px;color:var(--muted);border-radius:0 12px 12px 0}.warning{border-left-color:#f59e0b;background:#f59e0b12}.small{font-size:12px;color:var(--muted)}footer{border-top:1px solid #ffffff17;padding:24px 0;color:var(--muted);font-size:12px}@media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}.chartrow{grid-template-columns:110px 1fr 80px}.hero{padding-top:50px}}
+
+/* Shared portfolio visual language */
+::selection{background:#a78bfa55;color:#fff}
+a{transition:color .2s}
+a:focus-visible{outline:2px solid var(--cyan);outline-offset:4px;border-radius:5px}
+.top{position:sticky;top:0;z-index:10;background:#080b14e8;backdrop-filter:blur(16px)}
+.top a{display:inline-flex;align-items:center;gap:8px;padding:7px 0}
+.hero{position:relative}
+.hero:after{content:"";display:block;width:64px;height:2px;margin-top:28px;background:linear-gradient(90deg,var(--accent),var(--cyan))}
+.stat,.panel,.screenshot{box-shadow:0 14px 38px #0003}
+.stat,.panel{transition:transform .22s,border-color .22s}
+.stat:hover,.panel:hover{transform:translateY(-3px);border-color:#7463b0}
+.section h2{letter-spacing:-.035em}
+.screenshot img{transition:transform .35s}
+.screenshot img:hover{transform:scale(1.006)}
+footer a{color:var(--cyan)}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
 </style></head><body>
 <div class="top"><div class="wrap"><a href="../index.html">← Back to portfolio</a></div></div>
 <main class="wrap"><header class="hero"><div class="eyebrow">Case study 02 · Excel · Payments analytics</div><h1>UPI Transaction<br>Performance Dashboard</h1><p>A dashboard exploration of digital payment activity, transaction outcomes, UPI app usage, payment types and state-level patterns using a large transaction dataset.</p><div class="tags"><span class="tag">Microsoft Excel</span><span class="tag">PivotTables</span><span class="tag">PivotCharts</span><span class="tag">KPI reporting</span><span class="tag">Transaction analysis</span></div></header>
