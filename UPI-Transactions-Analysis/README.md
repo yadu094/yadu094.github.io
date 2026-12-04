@@ -1,56 +1,63 @@
-# UPI Transactions Analysis
+# UPI Transaction Performance Analysis
 
-**Project by Yadu Sharma | MBA – Business Analytics**
+**Excel dashboard project | Yadu Sharma | MBA — Business Analytics**
 
-A Microsoft Excel dashboard project exploring UPI transaction activity, transaction outcomes, app-wise performance, payment categories and state-level patterns.
+This project explores UPI transaction activity through summary KPIs, PivotTables, PivotCharts and interactive dashboard views. The analysis considers transaction outcomes, app-wise activity, transaction categories and geographic patterns.
 
-> This project folder is maintained inside the portfolio repository because the connected GitHub integration currently supports file and commit operations but does not expose a create-new-repository action. It is organized so it can be moved into a standalone public repository named `UPI-Transactions-Analysis` later without restructuring.
+<p>
+  <a href="https://yadu094.github.io/projects/upi-performance.html"><img src="https://img.shields.io/badge/Portfolio-Case%20Study-0B6E8A?style=for-the-badge" alt="Portfolio case study"></a>
+  <a href="https://github.com/yadu094/yadu094.github.io/tree/main/UPI-Transactions-Analysis"><img src="https://img.shields.io/badge/GitHub-Project%20Files-181717?style=for-the-badge&logo=github" alt="Project files"></a>
+</p>
 
-## Project overview
+## Dashboard preview
 
-The dashboard was created to make transaction activity easier to explore through summary KPIs, PivotTables, PivotCharts and interactive filters.
+![UPI Transaction Performance Dashboard](../assets/upi-dashboard.png)
 
-### Questions explored
+## Business questions explored
 
 - How are transactions distributed across successful, failed and pending outcomes?
-- Which UPI apps account for the largest transaction value?
+- Which UPI apps account for the largest transaction value in the current summary?
 - How does transaction amount vary by transaction type?
 - How do state-level transaction totals compare?
-- How many records carry a suspected-fraud indicator?
+- Which records carry a suspected-fraud indicator requiring further review?
 
 ## Tools and techniques
 
 - Microsoft Excel
 - Power Query
 - PivotTables and PivotCharts
-- KPI reporting and dashboard visualization
-- Interactive filters
+- KPI reporting
+- Dashboard visualization and interactive filters
 
-## Dashboard scope
+## Dataset scope
 
-The workbook's source table contains transaction-level fields for date/time, UPI app, customer and demographic attributes, state/city, merchant category, transaction type, payment mode, bank, transaction amount, cashback, fees, transaction status, failure reason, device operating system, risk score and suspected-fraud flag.
+The source table contains **502,887 rows** and includes transaction date/time, UPI app, customer and demographic attributes, state/city, merchant category, transaction type, payment mode, bank, transaction amount, cashback, fees, transaction status, failure reason, device operating system, risk score and suspected-fraud flag.
 
-## Important data validation note
+## Data validation and interpretation
 
-The workbook review identified a mismatch between the source data table (502,887 rows) and the record count represented in the existing pivot cache (237,239). The case-study figures currently published in the portfolio describe the existing pivot outputs. Refreshing all PivotTables against the complete source table and reconciling the row counts is necessary before treating those summary figures as full-dataset results.
+The workbook review identified a mismatch between the source data table (**502,887 rows**) and the record count represented in the existing pivot cache (**237,239 records**).
 
-A suspected-fraud flag is an indicator for investigation; it should not be interpreted as proof of fraud.
+The summary figures currently discussed in the portfolio reflect the existing pivot outputs. They should not be treated as reconciled full-dataset results until all PivotTables are refreshed against the complete source table and the totals are checked.
 
-## Files
+A suspected-fraud flag is a screening indicator for further review, not proof of fraud.
 
-- `analysis-notes.md` — interpretation and next validation steps.
-- `data-dictionary.md` — key fields and their analytical use.
+## Project documentation
 
-The original Excel workbook is not included in this folder at present. Add it only after confirming that it contains no personal, confidential or sensitive transaction information.
+- [Analysis notes](analysis-notes.md) — existing pivot summary and validation checklist.
+- [Data dictionary](data-dictionary.md) — field groups and their analytical use.
+- [Portfolio case study](https://yadu094.github.io/projects/upi-performance.html) — project context and interpretation.
 
-## Portfolio case study
+The original Excel workbook is not included in this folder at present. It should only be added after confirming it contains no personal, confidential or sensitive transaction information.
 
-https://yadu094.github.io/projects/upi-performance.html
+## What this project demonstrates
+
+Excel-based data exploration, dashboard design, KPI reporting, documentation of data limitations and responsible interpretation of risk-related indicators.
 
 ## Author
 
-Yadu Sharma  
-MBA – Business Analytics, Lovely Professional University  
-GitHub: https://github.com/yadu094  
-LinkedIn: https://www.linkedin.com/in/yadu09/  
-Email: yadusharma333@gmail.com
+**Yadu Sharma**  
+MBA — Business Analytics, Lovely Professional University
+
+- [Portfolio](https://yadu094.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/yadu09/)
+- [GitHub](https://github.com/yadu094)
