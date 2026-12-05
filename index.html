@@ -103,6 +103,46 @@ body{background:radial-gradient(ellipse at 15% -8%,#164d6a55,transparent 38%),ra
 .floating-note strong{letter-spacing:.01em}
 @media(max-width:900px){.hero-art{min-height:465px}.portrait-frame{height:390px;width:min(78%,310px)}}
 @media(max-width:600px){.hero-art{min-height:390px}.portrait-frame{height:350px;width:260px}.floating-note{right:0;bottom:20px}}
+
+/* Refined ribbon, tag and metadata styling */
+.chip,.aspiration-tags span{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:7px 12px;border-radius:9px;
+  font-size:10px;font-weight:750;letter-spacing:.055em;
+  text-transform:uppercase;line-height:1.35;
+  color:#d9faff;border:1px solid rgba(124,229,237,.30);
+  background:linear-gradient(135deg,rgba(124,229,237,.13),rgba(179,154,255,.10));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 5px 16px rgba(0,0,0,.12);
+  transition:transform .2s ease,border-color .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.chip:hover,.aspiration-tags span:hover{
+  transform:translateY(-2px);border-color:rgba(124,229,237,.65);
+  background:linear-gradient(135deg,rgba(124,229,237,.22),rgba(179,154,255,.16));
+  box-shadow:0 8px 22px rgba(0,0,0,.22),0 0 18px rgba(124,229,237,.08);
+}
+.timeline .date,.education-card .year{
+  display:inline-flex;align-items:center;gap:8px;
+  width:fit-content;max-width:100%;padding:6px 11px;margin-bottom:7px;
+  border:1px solid rgba(124,229,237,.26);border-radius:8px;
+  background:linear-gradient(110deg,rgba(124,229,237,.12),rgba(124,229,237,.035));
+  color:#a9f2f5;font-size:10px;font-weight:800;letter-spacing:.09em;
+  line-height:1.45;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:5px 9px;border:1px solid rgba(124,229,237,.20);
+  border-radius:7px;background:rgba(124,229,237,.055);
+  font-size:10px;letter-spacing:.14em;
+}
+.skill-card .level{
+  display:inline-flex;width:fit-content;padding:6px 10px;
+  border:1px solid rgba(124,229,237,.27);border-radius:8px;
+  background:rgba(124,229,237,.09);color:#a9f2f5;
+}
+.nav-cta{background:linear-gradient(120deg,rgba(179,154,255,.13),rgba(124,229,237,.08));box-shadow:inset 0 1px 0 rgba(255,255,255,.08);transition:all .2s}
+.nav-cta:hover{border-color:var(--cyan);box-shadow:0 7px 22px rgba(124,229,237,.12);transform:translateY(-1px)}
+@media(max-width:640px){.chip,.aspiration-tags span{font-size:9px;padding:6px 9px}.timeline .date,.education-card .year{font-size:9px}}
+
 </style>
 </head>
 <body>
