@@ -229,6 +229,41 @@ body{
  letter-spacing:.09em !important;
 }
 
+
+/* High-visibility purple ribbons — explicit skill-card selectors */
+#skills .skill-card > .level{
+ display:inline-flex !important;
+ padding:7px 13px !important;
+ color:#FFFFFF !important;
+ background:#6036A8 !important;
+ background-image:linear-gradient(120deg,#7044B8 0%,#4D2A86 100%) !important;
+ border:1px solid #B99AFF !important;
+ border-radius:8px !important;
+ box-shadow:0 4px 14px rgba(112,68,184,.34),inset 0 1px 0 rgba(255,255,255,.18) !important;
+}
+#skills .skill-card .chips > .chip{
+ display:inline-flex !important;
+ padding:7px 11px !important;
+ color:#F5EEFF !important;
+ background:#493071 !important;
+ background-image:linear-gradient(120deg,#50347C 0%,#35204F 100%) !important;
+ border:1px solid #9875D0 !important;
+ border-radius:8px !important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 3px 10px rgba(0,0,0,.18) !important;
+}
+#skills .skill-card .chips > .chip:hover{
+ color:#FFFFFF !important;
+ background:#6942A8 !important;
+ background-image:linear-gradient(120deg,#8055C5,#54318D) !important;
+ border-color:#D0B9FF !important;
+}
+#skills .learning .kicker,
+#skills > .wrap > .chips > .chip{
+ color:#F5EEFF !important;
+ background:linear-gradient(120deg,#50347C,#35204F) !important;
+ border:1px solid #9875D0 !important;
+}
+
 </style>
 </head>
 <body>
