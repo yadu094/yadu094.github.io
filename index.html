@@ -199,6 +199,36 @@ body{
 .timeline .date,.education-card .year{border-color:rgba(198,174,255,.30);background:linear-gradient(110deg,rgba(155,117,245,.15),rgba(155,117,245,.04));color:#DCCBFF}
 @media(max-width:640px){.chip,.aspiration-tags span{color:#E8DCFF}}
 
+
+/* Strong, consistent midnight-purple ribbons and skill badges */
+.kicker,.eyebrow,.skill-card .level,
+.chip,.aspiration-tags span,
+.timeline .date,.education-card .year{
+ color:#E8DCFF !important;
+ border:1px solid rgba(155,117,245,.58) !important;
+ background:linear-gradient(135deg,rgba(91,55,160,.48),rgba(39,24,68,.82)) !important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 4px 14px rgba(5,2,14,.24) !important;
+}
+.kicker,.eyebrow,.skill-card .level,.timeline .date,.education-card .year{
+ border-radius:8px !important;
+}
+.chip,.aspiration-tags span{
+ border-radius:9px !important;
+}
+.chip:hover,.aspiration-tags span:hover{
+ color:#fff !important;
+ border-color:#C6AEFF !important;
+ background:linear-gradient(135deg,rgba(126,83,215,.72),rgba(61,39,101,.92)) !important;
+ box-shadow:0 7px 20px rgba(91,55,160,.28) !important;
+}
+.skill-card .level{
+ display:inline-flex !important;
+ width:fit-content !important;
+ padding:7px 12px !important;
+ font-weight:800 !important;
+ letter-spacing:.09em !important;
+}
+
 </style>
 </head>
 <body>
